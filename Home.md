@@ -1,8 +1,5 @@
 Welcome to the yiicms wiki!
 
-
-Welcome to the Git@OSC wiki!
-
 nginx 配置参考
 --------------------------
 ```
